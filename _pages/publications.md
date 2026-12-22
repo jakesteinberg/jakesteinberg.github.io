@@ -23,6 +23,10 @@ nav_order: 4
 
 {% bibliography --query @*[keywords=submitted] %}
 
+<h2 class="bibliography">Accepted</h2>
+
+{% bibliography --query @*[keywords=accepted] %}
+
 <h2 class="bibliography">Published</h2>
 
 {% bibliography --query @article[journal] %}

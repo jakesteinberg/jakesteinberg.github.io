@@ -41,7 +41,7 @@ cv:
         start_date: 2013 # update if needed
         end_date: 2020
         highlights:
-          - "Dissertation: Eddy Vertical Structure and Variability: Vortex Evolution and the Geography of Geostrophic Turbulence"
+          - "Dissertation: [Eddy Vertical Structure and Variability: Vortex Evolution and the Geography of Geostrophic Turbulence](https://www.proquest.com/openview/60e28d852cdea92c54abfb9155a59ee5/1?pq-origsite=gscholar&cbl=18750&diss=y)"
           - "Advisor: Charles C. Eriksen"
           - Autonomous underwater vehicle (Seaglider, Deepglider) operations in the Northeast Pacific and Northwest Atlantic.
 
@@ -51,8 +51,6 @@ cv:
         studyType: M.S.
         start_date: 2013 # update if needed
         end_date: 2018 # update if needed
-        highlights:
-          - ordinary and partial differential equations
 
       - institution: University of Washington
         location: Seattle, WA
@@ -60,8 +58,6 @@ cv:
         studyType: M.S.
         start_date: 2013 # update if needed
         end_date: 2018 # update if needed
-        highlights:
-          - as part of the fulfillment of my PhD
 
       - institution: University of Maryland
         location: College Park, MD
@@ -80,12 +76,13 @@ cv:
       - bullet: "**Teaching Assistant**, University of Washington — ATM 509: Geophysical Fluid Dynamics I (Winter 2018, 2019, 2020)"
 
     Mentoring:
+      - bullet: "**Advisor** to Princeton CIMES postdoc (2026–present)"
       - bullet: "**Mentor**, NOAA Hollings, NOAA Lapenta, and Princeton CIMES Scholarship Programs (2023–2025)"
       - bullet: "**PhD Advisory Committee Member**, Temple University (2023–present)"
 
     Professional Activities:
-      - bullet: "International Space Science Institute - Science Team - Relationship between the Atlantic meridional overturning Circulation and Coastal Sea Level - 2025-2026"
-      - bullet: "U.S. CLIVAR - Phenomena, Observations, and Synthesis Panel Member (2024-2028)"
+      - bullet: "[International Space Science Institute - Science Team](https://teams.issibern.ch/atlanticmeridionaloverturningcirculation/) - Relationship between the Atlantic meridional overturning Circulation and Coastal Sea Level - 2025-2026"
+      - bullet: "[U.S. CLIVAR - Phenomena, Observations, and Synthesis Panel](https://usclivar.org/panels/pos) Member (2024-2028)"
       - bullet: "Ocean Sciences Meeting Session Co-Convener and Co-Chair (2024, 2022)"
       - bullet: "NASA ROSES PO-22 Review Panel Member"
       - bullet: "Peer reviewer — National Science Foundation, Nature Communications, Geophysical Research Letters, Journal of Climate, Journal of Physical Oceanography, Journal of Geophysical Research: Oceans, Journal of Advances in Modeling of Earth Systems, EGU - Ocean Science, Quarterly Journal of the Royal Meteorological Society, Continental Shelf Research, Advances in Space Research, Limnology and Oceanography, Earth's Future, Journal of Marine Systems"
