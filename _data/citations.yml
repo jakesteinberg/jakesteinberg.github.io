@@ -1,24 +1,24 @@
 metadata:
-  last_updated: '2026-09-07'
+  last_updated: '2026-12-22'
 papers:
   Brnb7nAAAAAJ:4DMP91E08xMC:
     citations: 0
     title: 'A dynamical downscaling approach for the improved representation of sub-annual coastal sea level variability: the importance of shelf and slope ocean dynamics'
     year: '2026'
   Brnb7nAAAAAJ:4TOpqqG69KYC:
-    citations: 2
+    citations: 4
     title: Deep ocean steric sea level change in the subtropical Northwest Atlantic Ocean
     year: '2025'
   Brnb7nAAAAAJ:9yKSN-GCB0IC:
-    citations: 129
+    citations: 139
     title: Role of shellfish aquaculture in the reduction of eutrophication in an urban estuary
     year: '2018'
   Brnb7nAAAAAJ:LkGwnXOMwfcC:
-    citations: 31
+    citations: 33
     title: 'NeverWorld2: An idealized model hierarchy to investigate ocean mesoscale eddies across resolutions'
     year: '2022'
   Brnb7nAAAAAJ:M3ejUd6NZC8C:
-    citations: 3
+    citations: 4
     title: 'A landscape of mesoscale eddy vertical structure: The influence of bathymetric slope and roughness on kinetic energy'
     year: '2025'
   Brnb7nAAAAAJ:MXK_kJrjxJIC:
@@ -26,11 +26,11 @@ papers:
     title: On the vertical structure of deep-ocean subinertial variability
     year: '2023'
   Brnb7nAAAAAJ:Se3iqnhoufwC:
-    citations: 21
+    citations: 26
     title: Seasonality of the mesoscale inverse cascade as inferred from global scale-dependent eddy energy observations
     year: '2022'
   Brnb7nAAAAAJ:ULOm3_A8WrAC:
-    citations: 11
+    citations: 15
     title: A Link between US East coast sea level and North Atlantic subtropical ocean heat content
     year: '2024'
   Brnb7nAAAAAJ:UeHWp8X0CEIC:
@@ -42,11 +42,11 @@ papers:
     title: 'Argo at a Crossroads: Achievements, Impacts, and the Imperative for Sustained Global Ocean Observations'
     year: '2026'
   Brnb7nAAAAAJ:YOwf2qJgpHMC:
-    citations: 10
+    citations: 11
     title: 'The GFDL-CM4X climate model hierarchy, Part I: model description and thermal properties'
     year: '2025'
   Brnb7nAAAAAJ:YsMSGLbcyi4C:
-    citations: 71
+    citations: 81
     title: "Diffusion\u2010based smoothers for spatial filtering of gridded geophysical data"
     year: '2021'
   Brnb7nAAAAAJ:_FxGoFyzp5QC:
@@ -59,14 +59,18 @@ papers:
     year: '2025'
   Brnb7nAAAAAJ:aqlVkmm33-oC:
     citations: 0
-    title: Steric-setup effects on US East Coast sea-level change
+    title: "Steric\u2010setup effects on US East Coast sea\u2010level change"
     year: '2026'
   Brnb7nAAAAAJ:kNdYIx-mwKoC:
-    citations: 17
+    citations: 18
     title: "Influence of deep\u2010ocean warming on coastal sea\u2010level decadal trends in the Gulf of Mexico"
     year: '2024'
+  Brnb7nAAAAAJ:mVmsd5A6BfQC:
+    citations: 1
+    title: Global Oceans
+    year: '2026'
   Brnb7nAAAAAJ:qjMakFHDy7sC:
-    citations: 62
+    citations: 64
     title: Bioextractive removal of nitrogen by oysters in Great Bay Piscataqua River estuary, New Hampshire, USA
     year: '2020'
   Brnb7nAAAAAJ:qxL8FJ1GzNcC:
@@ -78,11 +82,11 @@ papers:
     title: Automated glider tracking of a california undercurrent eddy using the extended kalman filter
     year: '2018'
   Brnb7nAAAAAJ:u5HHmVD_uO8C:
-    citations: 28
+    citations: 31
     title: Observed evolution of a California Undercurrent eddy
     year: '2019'
   Brnb7nAAAAAJ:ufrVoPGSRksC:
-    citations: 34
+    citations: 38
     title: 'GCM-filters: A Python package for diffusion-based spatial filtering of gridded data'
     year: '2022'
   Brnb7nAAAAAJ:zYLM7Y9cAGgC:
